@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+    <style>
+        body{
+            background-image: url('assets/index_background_image.png');
+            background-size: 80% 900px;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-book-shelf-line"></i>
+                <h2>Books World</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== SECTION 1 ===================== -->
+    <section class="section_1">
+        <h2>Smart Library Management System</h2>
+        <p>Streamline your library operations with our intuitive and powerful platform. Manage books, members, and more with ease.</p>
+        <div>
+            <button>Browse Books</button>
+            <button onclick="window.location.href='login.html'">Login</button>
+        </div>
+    </section>
+
+    <!-- ====================== SECTION 2 ===================== -->
+    <section class="section_2">
+        <h2>Key Features</h2>
+        <p>
+            Explore the powerful features that make our library management system the best choice for your institution.
+        </p>
+        <div class="section_2_container">
+            <div class="section_2_card">
+                <i class="ri-search-line"></i>
+                <h2>Search Books</h2>
+                <p>
+                    Quickly find books by title, author, or keyword with our advanced search functionality.
+                </p>
+            </div>
+            <div class="section_2_card">
+                <i class="ri-book-open-line"></i>
+                <h2>Borrow & Return</h2>
+                <p>
+                    Easily manage borrowing and returning of books with a simple and intuitive interface.
+                </p>
+            </div>
+            <div class="section_2_card">
+                <i class="ri-calendar-2-line"></i>
+                <h2>Track Due Dates</h2>
+                <p>
+                    Keep track of due dates and send reminders to members to avoid late returns.
+                </p>
+            </div>
+            <div class="section_2_card">
+                <i class="ri-settings-2-line"></i>
+                <h2>Admin Management</h2>
+                <p>
+                    Manage all aspects of your library, including books, members, and settings, with our comprehensive admin panel.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== SECTION 3 ===================== -->
+    <section class="section_3">
+        <h2>Why Choose Us</h2>
+        <div class="section_3_container">
+            <div class="section_3_card">
+                <i class="ri-cursor-line"></i>
+                <h2>Simple Interface</h2>
+                <p>
+                    Intuitive design for easy navigation and use.
+                </p>
+            </div>
+            <div class="section_3_card">
+                <i class="ri-time-line"></i>
+                <h2>Accurate & Fast Management</h2>
+                <p>
+                    Precise and efficient management of library resources.
+                </p>
+            </div>
+            <div class="section_3_card">
+                <i class="ri-shield-check-line"></i>
+                <h2>Time-Saving</h2>
+                <p>
+                    Automated processes save time and reduce manual effort.
+                </p>
+            </div>
+            <div class="section_3_card">
+                <i class="ri-folder-shield-line"></i>
+                <h2>Secure & Reliable</h2>
+                <p>
+                    Robust security measures to protect data and ensure system reliability.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== SECTION 4 ===================== -->
+    <section class="section_4">
+        <h2>What We Offer</h2>
+        <div class="section_4_container">
+            <div class="section_4_card">
+                <i class="ri-search-line"></i>
+                <h2>Easy Book Search</h2>
+                <p>Quickly find books by title, author, or keyword.</p>
+            </div>
+            <div class="section_4_card">
+                <i class="ri-book-open-line"></i>
+                <h2>Book Issue/Return</h2>
+                <p>Streamline the process of issuing and returning books.</p>
+            </div>
+            <div class="section_4_card">
+                <i class="ri-calendar-2-line"></i>
+                <h2>Due Date/Fine Tracking</h2>
+                <p>Automated tracking of due dates and fines for overdue items.</p>
+            </div>
+            <div class="section_4_card">
+                <i class="ri-group-line"></i>
+                <h2>User/Book Management</h2>
+                <p>Manage member accounts and book inventory efficiently.</p>
+            </div>
+            <div class="section_4_card">
+                <i class="ri-shield-check-line"></i>
+                <h2>Secure Login/Role-Based Access</h2>
+                <p>Secure access with role-based permissions for different user types.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_parts">
+                <div class="header_left"onclick="window.location.href='index.html'">
+                    <i class="ri-book-shelf-line"></i>
+                    <h2>Books World</h2>
+                </div>
+                <h4>Home</h4>
+                <h4>Books</h4>
+                <h4>About</h4>
+                <h4>Contact</h4>
+            </div>
+            <div class="footer_parts">
+                <h3>Terms of Service</h3>
+                <h3>Privacy Policy</h3>
+                <h3>Contact Us</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Address</span></h3>
+                <h3>45,west street, cornrer</h3>
+                <h3>3erg floor, chennai-60001</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Email</span></h3>
+                <h3>paygen1234@gmail.com</h3>
+                <h3>Social</h3>
+                <div class="footer_parts_flex">
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="ri-whatsapp-line"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-youtube-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2024 Academica Library. All rights reserved.</h2>
+        </div>
+    </footer>
+</body>
+</html>

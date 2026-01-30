@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-book-shelf-line"></i>
+                <h2>Books World</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== MY BOOKS SECTION ===================== -->
+    <section class="mybooks_section">
+        <h2>My Books</h2>
+        <p>Track your borrowed books and due dates.</p>
+        <h3>Issued Books</h3>
+        <div class="mybooks_section_table">
+            <table>
+                <thead>
+                    <tr>
+                    <th>Book Title</th>
+                    <th>Issue Date</th>
+                    <th>Due Date</th>
+                    <th>Fine</th>
+                    <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td data-label="Book Title">The History of Science</td>
+                    <td data-label="Issue Date">2024-07-15</td>
+                    <td data-label="Due Date">2024-08-15</td>
+                    <td data-label="Fine">$0.00</td>
+                    <td data-label="Status">
+                        <span class="status issued">Issued</span>
+                    </td>
+                    </tr>
+                    <tr>
+                    <td data-label="Book Title">Advanced Mathematics</td>
+                    <td data-label="Issue Date">2024-07-20</td>
+                    <td data-label="Due Date">2024-08-20</td>
+                    <td data-label="Fine">$0.00</td>
+                    <td data-label="Status">
+                        <span class="status issued">Issued</span>
+                    </td>
+                    </tr>
+                    <tr>
+                    <td data-label="Book Title">Introduction to Philosophy</td>
+                    <td data-label="Issue Date">2024-07-25</td>
+                    <td data-label="Due Date">2024-08-25</td>
+                    <td data-label="Fine">$0.00</td>
+                    <td data-label="Status">
+                        <span class="status issued">Issued</span>
+                    </td>
+                    </tr>
+                    <tr>
+                    <td data-label="Book Title">Literary Classics</td>
+                    <td data-label="Issue Date">2024-07-30</td>
+                    <td data-label="Due Date">2024-08-30</td>
+                    <td data-label="Fine">$0.00</td>
+                    <td data-label="Status">
+                        <span class="status issued">Issued</span>
+                    </td>
+                    </tr>
+                    <tr>
+                    <td data-label="Book Title">Modern Physics</td>
+                    <td data-label="Issue Date">2024-08-01</td>
+                    <td data-label="Due Date">2024-09-01</td>
+                    <td data-label="Fine">$0.00</td>
+                    <td data-label="Status">
+                        <span class="status issued">Issued</span>
+                    </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <button onclick="window.location.href='return.html'">Return Book</button>
+        </div>
+    </section>
+
+    <!-- ====================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_parts">
+                <div class="header_left"onclick="window.location.href='index.html'">
+                    <i class="ri-book-shelf-line"></i>
+                    <h2>Books World</h2>
+                </div>
+                <h4>Home</h4>
+                <h4>Books</h4>
+                <h4>About</h4>
+                <h4>Contact</h4>
+            </div>
+            <div class="footer_parts">
+                <h3>Terms of Service</h3>
+                <h3>Privacy Policy</h3>
+                <h3>Contact Us</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Address</span></h3>
+                <h3>45,west street, cornrer</h3>
+                <h3>3erg floor, chennai-60001</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Email</span></h3>
+                <h3>paygen1234@gmail.com</h3>
+                <h3>Social</h3>
+                <div class="footer_parts_flex">
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="ri-whatsapp-line"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-youtube-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2024 Academica Library. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

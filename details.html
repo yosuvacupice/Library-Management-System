@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-book-shelf-line"></i>
+                <h2>Books World</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== DETAILS SECTION 1 ====================== -->
+    <section class="details_section_1">
+        <h2>Book DetailsBook Details</h2>
+        <div class="details_section_1_container">
+            <div>
+                <h2 id="details-page-get-heading"></h2>
+                <p>
+                    Explore the evolution of physics from the late 19th century to the present day, covering quantum mechanics, relativity, and particle physics.
+                </p>
+                <button onclick="window.location.href='borrow.html'">Borrow Book<i class="ri-book-open-line"></i></button>
+            </div>
+            <div>
+                <img src="" alt="Borrow Book Image" id="details-page-get-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== DETAILS SECTION 2 ====================== -->
+    <section class="details_section_2">
+        <h2>Book Details</h2>
+        <div class="details_section_2_flex">
+            <div>
+                <h2>Author</h2>
+                <h3 id="details-page-get-author"></h3>
+            </div>
+            <div>
+                <h2>ISBN</h2>
+                <h3>365-36587589-25-4</h3>
+            </div>
+            <div></div>
+        </div>
+        <div class="details_section_2_flex">
+            <div>
+                <h2>Publisher</h2>
+                <h3>Academic press</h3>
+            </div>
+            <div>
+                <h2>Publish date</h2>
+                <h3>12-12-1990</h3>
+            </div>
+            <div></div>
+        </div>
+        <div class="details_section_2_flex">
+            <div>
+                <h2>Avaliable Copies</h2>
+                <h3>3</h3>
+            </div>
+            <div></div>
+            <div></div>
+        </div>
+        <h2>Description</h2>
+        <p>
+            This comprehensive volume traces the development of modern physics, from the groundbreaking discoveries of the late 19th century to the cutting-edge 
+            research of today. It delves into the key theories and experiments that have shaped our understanding of the universe, including quantum mechanics, relativity, and particle physics. 
+            The book also examines the contributions of prominent physicists and the societal impact of their work. 
+            Ideal for students and researchers alike, this book provides a thorough and engaging overview of the field.
+        </p>
+    </section>
+
+    <!-- ====================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_parts">
+                <div class="header_left"onclick="window.location.href='index.html'">
+                    <i class="ri-book-shelf-line"></i>
+                    <h2>Books World</h2>
+                </div>
+                <h4>Home</h4>
+                <h4>Books</h4>
+                <h4>About</h4>
+                <h4>Contact</h4>
+            </div>
+            <div class="footer_parts">
+                <h3>Terms of Service</h3>
+                <h3>Privacy Policy</h3>
+                <h3>Contact Us</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Address</span></h3>
+                <h3>45,west street, cornrer</h3>
+                <h3>3erg floor, chennai-60001</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Email</span></h3>
+                <h3>paygen1234@gmail.com</h3>
+                <h3>Social</h3>
+                <div class="footer_parts_flex">
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="ri-whatsapp-line"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-youtube-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2024 Academica Library. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

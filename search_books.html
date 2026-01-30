@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-book-shelf-line"></i>
+                <h2>Books World</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== SEARCH BOOKS SECTION ===================== -->
+    <section class="search_books_section">
+        <h2>Search & Browse Books</h2>
+        <p>Explore our extensive collection of academic resources.</p>
+        <div>
+            <i class="ri-search-line"></i>
+            <input type="text" placeholder="Search  for books by title, author, or keyword" id="bookSearch">
+        </div>
+        <div class="search_books_container">
+            <div class="search_books_card">
+                <img src="assets/search_books_image_1.png" alt="Dr. Ethan Harper">
+                <h2>Introduction to Quantum Physics</h2>
+                <p>Dr. Ethan Harper</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_2.png" alt="Dr. Eleanor Vance">
+                <h2>The History of Ancient Civilizations</h2>
+                <p>Dr. Eleanor Vance</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_3.png" alt="Prof. Charles Bennett">
+                <h2>Advanced Calculus for Engineers</h2>
+                <p>Prof. Charles Bennett</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_4.png" alt="Dr. Olivia Carter">
+                <h2>Molecular Biology: A Comprehensive Guide</h2>
+                <p>Dr. Olivia Carter</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_5.png" alt="William Shakespeare">
+                <h2>Shakespeare's Complete Works</h2>
+                <p>William Shakespeare</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_6.png" alt="Dr. Sophia Turner">
+                <h2>The Art of Data Analysis</h2>
+                <p>Dr. Sophia Turner</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_7.png" alt="Prof. Daniel Reed">
+                <h2>Philosophy of Mind</h2>
+                <p>Prof. Daniel Reed</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_8.png" alt="Global Economics Institute">
+                <h2>World Economic Trends 2024</h2>
+                <p>Global Economics Institute</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_9.png" alt="Ms. Amelia Hayes">
+                <h2>Creative Writing Handbook</h2>
+                <p>Ms. Amelia Hayes</p>
+            </div>
+            <div class="search_books_card">
+                <img src="assets/search_books_image_10.png" alt="Dr. Noah Foster">
+                <h2>Environmental Science Fundamentals</h2>
+                <p>Dr. Noah Foster</p>
+            </div>
+        </div>
+        <div>
+            <i class="ri-arrow-left-s-line"></i>
+            <h3>1</h3>
+            <h3>2</h3>
+            <h3>3</h3>
+            <h3>4</h3>
+            <h3>5</h3>
+            <i class="ri-arrow-right-s-line"></i>
+        </div>
+    </section>
+
+    <!-- ====================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_parts">
+                <div class="header_left"onclick="window.location.href='index.html'">
+                    <i class="ri-book-shelf-line"></i>
+                    <h2>Books World</h2>
+                </div>
+                <h4>Home</h4>
+                <h4>Books</h4>
+                <h4>About</h4>
+                <h4>Contact</h4>
+            </div>
+            <div class="footer_parts">
+                <h3>Terms of Service</h3>
+                <h3>Privacy Policy</h3>
+                <h3>Contact Us</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Address</span></h3>
+                <h3>45,west street, cornrer</h3>
+                <h3>3erg floor, chennai-60001</h3>
+            </div>
+            <div class="footer_parts">
+                <h3><span>Email</span></h3>
+                <h3>paygen1234@gmail.com</h3>
+                <h3>Social</h3>
+                <div class="footer_parts_flex">
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="ri-whatsapp-line"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-youtube-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2024 Academica Library. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>
